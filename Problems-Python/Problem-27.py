@@ -18,7 +18,7 @@ Input: num = 14
 Output: false
 Explanation: We return false because 3.742 * 3.742 = 14 and 3.742 is not an integer.
 '''
-
+# Solution 1
 def isPerfectSquare(num):
     if num <= 0:
         return False
@@ -30,4 +30,14 @@ def isPerfectSquare(num):
     for fac in factors:
         if (fac ** 2)  == num:
             return True
+    return False
+
+
+# Solution 2 in a very optimize way
+def isPerfectSquare(num):
+    if num <= 0:
+        return False
+    num2 = num **0.5
+    if num2 == int(num2):
+        return True
     return False
